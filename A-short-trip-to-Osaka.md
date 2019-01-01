@@ -18,19 +18,16 @@
 ** [오사카 라피트 티켓 수령 & 탑승](http://blog.naver.com/PostView.nhn?blogId=klooktravel&logNo=220977060280)
 * 숙소 이동 & 취침
 ** [스위소텔 난카이 오사카](https://www.swissotel-osaka.co.jp/)
-
 ## 2019.01.19
 * 조식 (포함 되어 있음)
 * 세부 여행 일정 미정
 * 숙소 이동 & 취침
 ** [스위소텔 난카이 오사카](https://www.swissotel-osaka.co.jp/)
-
 ## 2019.01.18
 * 조식 (포함 되어 있음)
 * 세부 여행 일정 미정
 * 숙소 이동 & 취침
 ** [칸데오 호텔 오사카 남바](https://www.candeohotels.com/namba/)
-
 ## 2019.01.18</td>
 * 조식 별도
 * 세부 일정 미정
