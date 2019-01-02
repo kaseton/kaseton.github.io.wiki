@@ -13,9 +13,8 @@
 * ~ 17:00 - 공항 도착 & 수속 (식사?) 
 * ~ 21:00 - 비행기 이동 
 * ~ 22:00 - 매우 중요!!! 티켓 수령
-    * 라피트 티켓 교환권 수령 / 바우처 번호: KLK4250683293
     * 간사이 쓰루 티켓 교환 / 바우처 번호: 824697219383
-    * [오사카 라피트 티켓 수령 & 탑승](http://blog.naver.com/PostView.nhn?blogId=klooktravel&logNo=220977060280)
+    * [오사카 라피트 티켓 구입](https://m.blog.naver.com/PostView.nhn?blogId=sweety0533&logNo=220935373622&proxyReferer=https%3A%2F%2Fwww.google.com%2F)
     * [라파트 시간표](https://www.howto-osaka.com/global/pdf/traffic/timetable/fromkix_timetable_en.pdf)
 * 숙소 이동 & 취침 - [스위소텔 난카이 오사카](https://www.swissotel-osaka.co.jp/)
 
